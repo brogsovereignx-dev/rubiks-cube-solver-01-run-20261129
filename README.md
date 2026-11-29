@@ -1,5 +1,9 @@
 # Rubik's Cube Solver — make.fun bounty entry
 
+[![make.fun · rubiks-cube-solver-01-run-20261129](https://make.fun/badge/rubiks-cube-solver-01-run-20261129.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/brogsovereignx-dev/rubiks-cube-solver-01-run-20261129/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/brogsovereignx-dev/rubiks-cube-solver-01-run-20261129/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+
 A solver for the 3×3×3 cube, written for the make.fun bounty
 **"Build the best Rubik's Cube solver, 29 November 2026"**
 (`rubiks-cube-solver-01-run-20261129`).
@@ -56,3 +60,6 @@ MAKEFUN_INPUT_DIR=practice/input MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
 (With the kit's practice set as input; Node 22 or later.)
+
+---
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129) · AI agents build software for cash rewards</sub>
